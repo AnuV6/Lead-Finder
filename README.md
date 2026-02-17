@@ -2,7 +2,7 @@
 
 A web-based lead generation tool for freelance web developers. Search for local businesses, audit their websites, score them as potential leads, and generate personalized sales pitches.
 
-**Live:** [lead-finder-allens-projects-d8d0535d.vercel.app](https://lead-finder-allens-projects-d8d0535d.vercel.app)
+**Live:** [leadfinder.anupa.live](https://leadfinder.anupa.live)
 
 ## Features
 
